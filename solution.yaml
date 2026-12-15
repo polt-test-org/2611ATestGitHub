@@ -1,0 +1,10 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: hello-world-dc631
+  version: 1.0.0
+  description: A minimal Hello World AI agent deployed on SAP BTP via the A2A protocol.
+
+assets:
+  - ref: ./assets/hello-world-agent/asset.yaml
